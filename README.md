@@ -32,17 +32,6 @@ Open the URL Vite prints, normally [http://127.0.0.1:5173](http://127.0.0.1:5173
 | `npm run build` | Type-check and build static assets in dist |
 | `npm run preview` | Serve the built app locally |
 
-## Host on Vercel
-
-1. Sign in to [Vercel](https://vercel.com/login), then open [Vercel Drop](https://vercel.com/drop).
-2. Drag the prepared `virtual-process-plant.zip` onto the page. You can also upload the current `dist` folder after running `npm run build`. Upload just one of these.
-3. Select your team, name the project `virtual-process-plant` and choose **Deploy**. Copy the production URL Vercel returns. The home page opens the PID simulator. Append `/#cascade` to the domain to open the three-tank plant directly.
-4. For later changes, run `npm run build` in the project folder and drop the updated `dist` folder onto the existing project in your dashboard. The original ZIP is a snapshot. See the [Vercel Drop guide](https://vercel.com/docs/drop) for project updates.
-
-Both simulators run in each visitor's browser with separate state. Register values are available for reference. The Modbus listener is a local Vite plugin and remains on the lab computer. Use the local startup instructions for PLC practice.
-
-If you deploy from a Git repository or the CLI, use the project root containing `vercel.json`. It selects Vite, installs with `npm ci`, builds with `npm run build` and publishes `dist`. No environment variables are required.
-
 ## Navigation and preferences
 
 Choose **PID Control Simulator** or **Three Cascade Tank** in the sidebar. Switching pages pauses the previous experiment, retains its state in memory and releases PLC control. The bottom gear opens **Application settings** for appearance and the shared Modbus TCP server. Each toolbar’s **Modbus addresses** dialog shows that plant’s map and live raw values. On the PID page, **Process settings** in the schematic header configures the tank. The controller header opens PID settings.
