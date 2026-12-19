@@ -1,0 +1,6 @@
+node_modules
+dist
+.env*
+*.log
+virtual-process-plant.zip
+.DS_Store
